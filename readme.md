@@ -20,8 +20,6 @@ npm install @ultirequiem/drive-link
 
 ESM only, types included: the same import works in Node.js, Bun and browsers.
 
-> Check [platforms](./platforms.md) for other runtime options.
-
 ## Support
 
 Open an Issue, I will check it as soon as possible 👀
