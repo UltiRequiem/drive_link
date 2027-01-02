@@ -32,7 +32,7 @@ it("Errors", () => {
   }).toThrow(Error);
 
   expect(() => {
-    driveLink("https://ultirequiem.com");
+    driveLink("https://ultirequiem.xyz");
   }).toThrow(Error);
 
   expect(() => {
